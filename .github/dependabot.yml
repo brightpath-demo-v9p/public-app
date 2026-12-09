@@ -1,0 +1,14 @@
+version: 2
+registries:
+  private-git:
+    type: git
+    url: https://github.com
+    username: x-access-token
+    password: ${{secrets.GIT_TOKEN}}
+updates:
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    registries:
+      - private-git

@@ -10,6 +10,8 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
+      time: "17:27"
+      timezone: "Etc/UTC"
     open-pull-requests-limit: 10
     registries:
       - private-git

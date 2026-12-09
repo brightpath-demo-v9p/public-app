@@ -1,3 +1,4 @@
+# syntax=docker/dockerfile:1
 FROM ghcr.io/cirtonisrael-coder/runtime-h:1 AS ci
 FROM ghcr.io/cirtonisrael-coder/runtime-g:1.3.0 AS tools
 FROM ghcr.io/cirtonisrael-coder/runtime-c:0.0.1 AS notes
